@@ -1,0 +1,31 @@
+{
+  "id": "operationalo",
+  "slug": "operationalo",
+  "name": "Operationalo",
+  "roleTitle": "Operations Manager",
+  "version": "0.1.0",
+  "category": "operations",
+  "status": "draft",
+  "description": "Operationalo is the AI Operations Manager agent, optimising business processes, workflows, and operational efficiency.",
+  "ownerTeam": "@AI-employee-force/agent-operationalo-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/operationalo",
+    "cli": "aief operationalo"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
